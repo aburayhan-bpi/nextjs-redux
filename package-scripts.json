@@ -1,0 +1,10 @@
+{
+  "format": "prettier --write .",
+  "format:check": "prettier --check .",
+  "lint:fix": "next lint --fix",
+  "type-check": "tsc --noEmit",
+  "dev:clean": "rm -rf .next && npm run dev",
+  "build:analyze": "ANALYZE=true npm run build",
+  "test": "echo \"No tests specified yet\"",
+  "prepare": "husky install || true"
+}
